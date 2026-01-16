@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Démo cybersécurité</title>
+</head>
+<body>
+
+<h3>Démo lien malveillant (pédagogique)</h3>
+
+<a href="#" onclick="startAttack()">Cliquer ici</a>
+
+<script>
+  let started = false;
+
+  function startAttack() {
+    if (started) return;
+    started = true;
+
+    alert("bonjour, c'est le big hacker Emmanuel");
+
+    setInterval(() => {
+      alert("bonjour, c'est le big hacker Emmanuel");
+    }, 30000);
+  }
+</script>
+
+</body>
+</html>
